@@ -1223,10 +1223,10 @@ export default function DeckMintApp() {
               A structured prompt library + editor for making high-quality, modern social graphics and carousels (the kind people actually save and share in 2026).
             </div>
             <div className="mt-1.5 text-[11px]">
-              <strong>Loop:</strong> Browse templates → Edit the 6 fields on the right (live preview updates) → Generate a real PNG (local canvas or with your OpenAI key in the sidebar) → Export the image + the exact prompt, or click the emerald button on the card to make that beautiful result the permanent thumbnail for the template.
+              <strong>The normal-person loop (this is the new default):</strong> Browse → (optionally) tweak the 6 fields → Click the big emerald “Seed high-quality real examples” (or the per-card button). With no key pasted, this uses DeckMint’s shared AI (the key lives only on the Vercel server for this deployment). You get real modern generated images in the library immediately. Paste your own OpenAI key in the left sidebar only if you want unlimited volume or fully private calls.
             </div>
             <div className="mt-1 text-[10px] text-[var(--text-muted)]">
-              The CSS previews will always look cheap at small sizes. The "✨ Generate &amp; use as thumbnail" buttons (and the big seed button below) are how you make the library look like a serious collection of high-end work instead of a 1997 internal tool.
+              CSS mocks are only fallbacks now. The real experience is the hosted/shared AI path (or your key). One click on the seed button is what makes the whole thing feel valuable instead of confusing and low-end.
             </div>
           </div>
 
